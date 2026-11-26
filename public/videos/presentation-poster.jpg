@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect fill="#07061a" width="1280" height="720"/>
+  <text x="640" y="360" font-family="system-ui, sans-serif" font-size="48" font-weight="bold" fill="#ff4fd8" text-anchor="middle" dominant-baseline="middle">Taguet Productions</text>
+  <text x="640" y="420" font-family="system-ui, sans-serif" font-size="24" fill="#b4aed6" text-anchor="middle" dominant-baseline="middle">Vidéo de présentation</text>
+</svg>
