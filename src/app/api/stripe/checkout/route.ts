@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server'
 import Stripe from 'stripe'
 
+export const dynamic = 'force-dynamic'
+
 const playlistPrices: Record<string, { name: string; priceId?: string; amount: number }> = {
   news: { name: 'Taguet News', amount: 900 },
   fadak: { name: 'Projet Fadak', amount: 900 },
