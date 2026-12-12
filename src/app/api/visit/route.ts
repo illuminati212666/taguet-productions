@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server'
-import { recordVisit, parseUserAgent } from '@/lib/visits'
+import { recordVisitAsync, parseUserAgent } from '@/lib/visits'
 
 export const runtime = 'nodejs'
 export const dynamic = 'force-dynamic'
@@ -18,7 +18,7 @@ export async function POST(req: Request) {
     const parsed = parseUserAgent(ua)
     const xff = oneHeader(req, 'x-forwarded-for')
     const realIp = oneHeader(req, 'x-real-ip')
-    recordVisit({
+    await recordVisitAsync({
       ts: Date.now(),
       path: String(body.path || url.searchParams.get('path') || '/').slice(0, 300),
       referer: String(body.referer || headers.get('referer') || '').slice(0, 300),
